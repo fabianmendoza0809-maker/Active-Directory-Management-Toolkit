@@ -1,0 +1,22 @@
+﻿# Informes generados localmente
+reportes/*.csv
+reportes/*.html
+reportes/*.txt
+
+# Credenciales y configuraciones privadas
+*.credential
+*.secret
+.env
+config/*Private*
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Archivos de Visual Studio Code
+.vscode/
+# Copias de seguridad locales
+respaldo-antes-utf8/
+
+# Configuracion privada del laboratorio
+config/ToolkitConfig.ps1
